@@ -1,0 +1,21 @@
+MacClient/Sources/Views/Overlay/FloatingOverlayWindow.swift
+  s_659a3b6d1aebf9::t_667ced8d24ed16 649-671,724-725
+MacClient/Tests/ClientRegressionTests.swift
+  s_659a3b6d1aebf9::t_9e174e5a8c0fb4 1,6-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "893922df9fc3112bb8811766db521d96daa9a90b",
+  "prompts": {},
+  "sessions": {
+    "s_659a3b6d1aebf9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26738-9d65-7293-b608-c982d4bd2399",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Vadim Shashin <git@enapiuz.com>"
+    }
+  }
+}
